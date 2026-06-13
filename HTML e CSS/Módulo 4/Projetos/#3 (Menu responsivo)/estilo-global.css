@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: hwb(0 96% 4%);
+    color: #000000;
+}
+
+header {
+    padding: 48px 32px 48px 32px;
+    text-align: center;
+    background-color: rgb(197, 241, 241);
+}
+
+#botao {
+    display: none;
+}
+
+main {
+    text-align: justify;
+    background-color: #e4e4e459;
+    width: 724px;
+    padding: 24px;
+    margin: 0 auto;
+}
+
+ul {
+    list-style-position: inside;
+}
+
+footer {
+    padding: 24px;
+    text-align: center;
+    background-color: rgba(102, 149, 190, 0.24);
+}

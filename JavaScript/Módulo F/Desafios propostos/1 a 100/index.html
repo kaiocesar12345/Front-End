@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1 a 100</title>
+</head>
+<body>
+    <h1>1 a 100</h1>
+        <input id="numero" type="number" placeholder="Insira um número de 1 a 100"></input>
+        <button type="button" id="adicionar" onclick="adicionar()">adicionar</button>
+        <div id="feedback" style="width: 244px; height: 300px; overflow-y: scroll;"></div>
+        <button type="button" id="finalizar" onclick="finalizar()">Finalizar e analisar</button>
+    <script>
+        function adicionar() {
+            let numero = document.querySelector(`#numero`)
+            if (numero.value == "" || numero.value == 0 || numero.value == feedback) {
+                alert(`Valor inválido ou já adicionado. Tente novamente.`)
+            }
+            else {
+                document.querySelector(`#feedback`).innerText += `Valor adicionado: ${feedback = numero.value}\n`
+            }
+        }
+    </script>
+</body>
+</html>

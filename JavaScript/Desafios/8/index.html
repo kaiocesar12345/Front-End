@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">Calcule seu desconto</button>
+    <div id="valororiginal"></div>
+    <div id="economia"></div>
+    <div id="valorfinal"></div>
+    <script>
+        const preco = Number(prompt("qual o preço do produto?"));
+        btn.addEventListener('click', () => {
+        const valorfinal = preco - (preco * 0.10);
+        document.getElementById('valororiginal').innerText = `Preço ORIGINAL: R$ ${preco.toFixed(2)}.`;
+        document.getElementById('economia').innerText = `Valor ECONOMIZADO (descontado): R$ ${(preco / 10).toFixed(2)}.`;
+        document.getElementById('valorfinal').innerText = `Preço FINAL: R$ ${valorfinal.toFixed(2)}.`;
+        })
+    </script>
+</body>
+</html>

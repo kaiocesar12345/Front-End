@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identificador</title>
+</head>
+<body>
+    <h1>Identificador</h1>
+        <input id="ano" type="Number" placeholder="Qual seu ano de nascimento?" style="width: 224px; height: 24px;"></input>
+        <br>
+        <input type="radio" name="sexo" value="masculino">Masculino</input>
+        <input type="radio" name="sexo" value="feminino">Feminino</input>
+        <br>
+        <button type="button" id="verificar" style="width: 200px; height: 64px;" onclick="verificar()">Vertificar idade</button>
+        <div id="resultado"></div>
+    <script>
+        const dataatual = new Date();
+        function verificar() {
+            const anoatual = dataatual.getFullYear();
+            const idade = anoatual - Number(ano.value);
+            const sexo = document.querySelector('input[name="sexo"]:checked');
+            if (sexo === null || ano.value === '' ) {
+                alert('Insira ano de nascimento e sexo para prosseguir');
+            }
+            else{
+                document.querySelector(`#resultado`).innerText = `Sua idade é: ${idade} e seu sexo é: ${sexo.value}`
+            }
+        }
+    </script>
+</body>
+</html>

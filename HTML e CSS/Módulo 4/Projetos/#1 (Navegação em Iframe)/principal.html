@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <link rel="icon" href="pacote-d013/favicon.ico">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Projeto 1</title>
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: row-reverse;
+            font-family: Arial, sans-serif;
+            background-image: url('pacote-d013/imagens/fundo-madeira.jpg');
+            background-size: cover;
+        }
+
+        nav {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            gap: 24px;
+            height: 96vh;
+            padding-top: 40px;
+            padding-right: 40px;
+        }
+
+        nav > #instagram > img,
+        nav > #Home > img,
+        nav > #github > img {
+            width: 64px;
+            height: 64px;
+            border: 2px solid transparent;
+            border-radius: 50%;
+            transform: rotate(0deg) scale(1) translateY(0px);
+            transition: all 0.0s ease-in-out;
+        }
+
+        nav > #instagram > img:hover,
+        nav > #Home > img:hover,
+        nav > #github > img:hover {
+            border: 2px solid #ffffff;
+            box-shadow: 8px 8px 4px 0px rgba(0, 0, 0, 0.267);
+            transform: rotate(8deg) scale(1.1) translateY(-4px);
+            transition: all 0.1s ease-in-out;
+            cursor: pointer;
+        }
+
+        nav > #instagram > img:active,
+        nav > #Home > img:active,
+        nav > #github > img:active {
+            transform: rotate(8deg) scale(1) translateY(-4px);
+            box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.267);
+            transition: all 0s ease-in-out;
+        }
+
+        main {
+            display: flex;
+            margin: auto;
+            justify-content: center;
+        }
+
+        main > #iphone {
+        position: relative;
+        width: 450px;
+        height: 904px;
+        }
+
+        main > #iphone > #interface {
+            position: absolute;
+            width: 400px;
+            height: 712px;
+            border-radius: 32px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="telas-extras/home.html" target="mockup" id="Home">
+            <img src="pacote-d013/imagens/Logos/logo-home.jpg" alt="Início">
+        </a>
+
+        <a href="telas-extras/instagram.html" target="mockup" id="instagram">
+            <img src="pacote-d013/imagens/Logos/logo-instagram.jpg" alt="Instagram: Gustavo Guanabara">
+        </a>
+
+        <a href="telas-extras/github.html" target="mockup" id="github">
+            <img src="pacote-d013/imagens/Logos/logo-github.jpg" alt="Github: Gustavo Guanabara">
+        </a>
+    </nav>
+
+    <main>
+        <section id="iphone">
+            <img src="pacote-d013/imagens/frame-iphone.png"
+                 alt="Tela do Projeto 1"
+                 style="width: 100%; height: 100%;">
+            <iframe
+                id="interface"
+                name="mockup"
+                src="telas-extras/home.html"
+                title="Interface do Projeto 1"
+                frameborder="0">
+            </iframe>
+        </section>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conversor de Metros</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      font-size: 18px;
+      margin-bottom: 20px;
+      box-sizing: border-box;
+    }
+
+    .resultado {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .resultado span:first-child {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Conversor de Metros</h1>
+
+    <input 
+      type="number" 
+      id="metros" 
+      placeholder="Digite o valor em metros"
+      oninput="converter()"
+    />
+
+    <div id="resultados"></div>
+  </div>
+
+  <script>
+    const unidades = [
+      { nome: "Quilômetros", simbolo: "km", fator: 0.001 },
+      { nome: "Hectômetros", simbolo: "hm", fator: 0.01 },
+      { nome: "Decâmetros", simbolo: "dam", fator: 0.1 },
+      { nome: "Decímetros", simbolo: "dm", fator: 10 },
+      { nome: "Centímetros", simbolo: "cm", fator: 100 },
+      { nome: "Milímetros", simbolo: "mm", fator: 1000 },
+      { nome: "Micrômetros", simbolo: "µm", fator: 1000000 },
+      { nome: "Nanômetros", simbolo: "nm", fator: 1000000000 },
+      { nome: "Polegadas", simbolo: "in", fator: 39.3701 },
+      { nome: "Pés", simbolo: "ft", fator: 3.28084 },
+      { nome: "Jardas", simbolo: "yd", fator: 1.09361 },
+      { nome: "Milhas", simbolo: "mi", fator: 0.000621371 },
+      { nome: "Milhas náuticas", simbolo: "nmi", fator: 0.000539957 }
+    ];
+
+    function converter() {
+      const metros = parseFloat(document.getElementById("metros").value);
+      const resultados = document.getElementById("resultados");
+
+      resultados.innerHTML = "";
+
+      if (isNaN(metros)) return;
+
+      unidades.forEach(unidade => {
+        const valor = metros * unidade.fator;
+
+        resultados.innerHTML += `
+          <div class="resultado">
+            <span>${unidade.nome}</span>
+            <span>${valor.toLocaleString("pt-BR")} ${unidade.simbolo}</span>
+          </div>
+        `;
+      });
+    }
+  </script>
+
+</body>
+</html>

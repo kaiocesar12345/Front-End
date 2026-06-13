@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: antiquewhite;
+    padding: 48px 64px 48px 64px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+}
+
+article {
+    align-items: flex-start;
+    display: flex;
+    padding: 32px;
+    gap: 64px
+}
+
+#artigo1 > #imagem > img {
+    width: 560px;
+    height: 320;
+}

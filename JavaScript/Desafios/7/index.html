@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor Monetário</title>
+</head>
+<body>
+    <input type="number" id="Saldo" placeholder="Qual seu saldo atual?">
+    <button onclick="convert()">Converter para Reais</button>
+    <p id="resultado"></p>
+    <script>
+        const cota = prompt("Qual a cotação atual do dólar?".replace(',', '.'));
+        const saldo = document.getElementById('Saldo'.replace(',', '.'));
+        function convert() {
+            const resultado = saldo.value / cota;
+            document.getElementById('resultado').innerText = `Com R$ ${saldo.value} você conseguirá comprar: UR$ ${resultado.toFixed(2)}`;
+        }    
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada</title>
+</head>
+<body>
+    <h1>tabuada</h1>
+    <input type="number" placeholder="Digite um número" id="valor">
+    <button type="button" id="botao" onclick="ver()">Ver tabuada</button>
+    <div id="resultados"></div>
+    <script>
+        function ver() {
+            if (valor.value <= 0) {
+                alert(`Insira um valor`)
+            }
+            else {            let valor = Number(document.querySelector('#valor').value)
+                tabuada = 0
+                document.querySelector('#resultados').innerHTML = '';
+                while (tabuada < 10) {
+                    tabuada += 1
+                    document.querySelector(`#resultados`).innerText += `${tabuada} x ${valor} = ${tabuada * valor}\n`
+                }
+            }
+        }
+    </script>
+</body>
+</html>

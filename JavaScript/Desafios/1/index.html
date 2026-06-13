@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio mensagens</title>
+</head>
+<body>
+    <button id="btn1">1 Clique aqui</button>
+    <button id="btn2">2 Clique aqui</button>
+    <button id="btn3">3 Clique aqui</button>
+    <script>
+        const btn1 = document.querySelector('#btn1');
+        const btn2 = document.querySelector('#btn2');
+        const btn3 = document.querySelector('#btn3');
+        btn1.addEventListener('click', () => {
+            alert('Você clicou no botão 1');
+        });
+        btn2.addEventListener('click', () => {
+            alert('Você clicou no botão 2');
+        });
+        btn3.addEventListener('click', () => {
+            alert('Você clicou no botão 3');
+        });
+    </script>
+</body>
+</html>

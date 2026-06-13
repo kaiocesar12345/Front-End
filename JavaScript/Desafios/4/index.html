@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">Comprar produto</button>
+    <script>
+        let botão = document.querySelector("#btn");
+        botão.addEventListener('click', () => {
+        let nomeproduto = prompt("Digite o nome do produto");
+        let valorproduto = Number(prompt("Digite o valor do produto (R$)"));
+        let valorpago = Number(prompt("Digite o valor pago (R$)"));
+        const troco = valorpago - valorproduto;
+        alert(`Você comprou: ${nomeproduto} \nValor do produto: R$ ${valorproduto.toFixed(2)}. \nValor pago: R$ ${valorpago.toFixed(2)} \nSeu troco: R$ ${troco.toFixed(2)}`);
+        });
+    </script>
+</body>
+</html>

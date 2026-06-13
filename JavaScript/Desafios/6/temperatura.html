@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Temperatura</title>
+</head>
+<body>
+    <input type="Number" id="celsius" placeholder="Digite a temperatura em Celsius" oninput="converter()">
+    <div id="resultados">
+        <p id="fahrenheit"></p>
+        <p id="kelvin"></p>
+    </div>
+    <script>
+        function converter() {
+            const celsiusInput = document.getElementById('celsius');
+            const fahrenheitOutput = document.querySelector('#fahrenheit');
+            const kelvinOutput = document.querySelector('#kelvin');
+            const resultadofahrenheit = (celsiusInput.value * 9/5) + 32;
+            const resultadokelvin = parseFloat(celsiusInput.value) + 273.15;
+            fahrenheitOutput.textContent = `Temperatura em Fahrenheit: ${resultadofahrenheit.toFixed(2)} °F`;
+            kelvinOutput.textContent = `Temperatura em Kelvin: ${resultadokelvin.toFixed(2)} °K`;
+        }
+    </script>
+</body>
+</html>

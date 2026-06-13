@@ -1,0 +1,37 @@
+#IDmenu {
+    display: none;
+}
+
+#menu {
+    display: flexbox;
+    background-color: #e4e4e4;
+    height: 124px;
+}
+
+#menu > ul{
+    display: flex;
+    height: 100%;
+    flex-wrap: nowrap;
+}
+
+#menu > ul > li {
+    list-style: none;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+#menu > ul > li > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    text-decoration: none;
+    list-style: none;
+    color: #1d2b23;
+}
+
+#menu > ul > li > a:hover {
+    background-color: #172d91;
+    color: #ffffff;
+}

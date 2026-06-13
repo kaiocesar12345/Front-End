@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhaskara</title>
+</head>
+<body>
+    <h1>Calculadora de Bhaskara</h1>
+    <button id="calcular" onclick="calcular()" style="width: 200px; height: 64px;">Inserir valores e calcular</button>
+    <div id="resultado"></div>
+    <script>
+        function calcular() {
+            const a = prompt(`Valor de A: `)
+            const b = prompt(`Valor de B: `)
+            const c = prompt(`Valor de C: `)
+            const delta = (b * b) - (4 * a * c);
+            document.querySelector(`#resultado`).innerHTML = `<h2>Resultado:</h2>
+        <p style="font-weight: 500; font-size: large;">Equação atual: ${a}x² + ${b}x + ${c} = 0</p>
+        <p style="font-weight: 500; font-size: large;">Cálculo Delta: Δ = ${b}² - 4 . ${a} . ${c} </p>
+        <p style="font-weight: 500; font-size: large;">Resultado: Δ = ${delta}</p>`
+        }
+    </script>
+</body>
+</html>

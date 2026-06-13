@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  gap: 0;
+  row-gap: 0;
+  box-sizing: border-box;
+}
+
+body{
+  height: 100dvh;
+}
+
+.container {
+  display: grid;
+  height: 100dvh;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 100px 60px 1fr 80px;
+}
+
+.item {
+  border: 0.5px dashed rgb(124, 255, 146);
+}
+
+#topo {
+  grid-row: 1 / 2;
+  grid-column: 1 / 5;
+}
+
+#menu {
+  grid-row: 2 / 3;
+  grid-column: 1 / 5;
+}
+
+#principal {
+  grid-row: 3 / 4;
+  grid-column: 1 / 4;
+}
+
+#secundario {
+  grid-row: 3 / 4;
+  grid-column: 4 / 5;
+}
+
+#rodape {
+  grid-row: 4 / 5;
+  grid-column: 1 / 5;
+}

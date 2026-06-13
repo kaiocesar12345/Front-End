@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: column wrap;
+    padding: 24px;
+    gap: 32px;
+}
+
+.lista {
+    display: flex;
+    width: 100%;
+    gap: 16px;
+    flex-flow: column nowrap;
+}
+
+li {
+    display: inline-block;
+    padding: 20px 24px 20px 24px;
+    background-color: rgb(233, 211, 255);
+    text-align: center;
+    list-style: none;
+    border-radius: 16px;
+}
+
+li:hover {
+    background-color: rgb(152, 49, 255);
+    color: white;
+}
+
+main {
+    padding: 32px;
+    background-color: #0000001a;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador quicante</title>
+</head>
+<body>
+    <h1>Contador quicante</h1>
+    <input type="number" id="inicio" placeholder="Início">
+    <input type="number" id="fim" placeholder="Fim">
+    <input type="number" id="passos" placeholder="Passos">
+    <button type="button" id="iniciar" onclick="iniciar()">Iniciar contagem</button>
+    <div id="resultados"></div>
+    <script>
+        function iniciar() {
+            if (inicio.value == ""|| fim.value == "" || passos.value == "") {
+                alert(`Insira todos os dados para prosseguir.`)
+            }
+            else {
+                if (passos.value > 0) {
+                    let inicio = Number(document.querySelector('#inicio').value)
+                    let fim = Number(document.querySelector('#fim').value)
+                    let passos = Number(document.querySelector('#passos').value)
+                    for (inicio; inicio <= fim ; inicio += passos) {
+                        document.querySelector(`#resultados`).innerText += `${inicio} -- `
+                    }
+                }
+                else {
+                    let inicio = Number(document.querySelector('#inicio').value)
+                    let fim = Number(document.querySelector('#fim').value)
+                    passos = 1
+                    alert(`Valor inválido para Passos. Definindo valor como 1`)
+                    for (inicio; inicio <= fim ; inicio += passos) {
+                        document.querySelector(`#resultados`).innerText += `${inicio} -- `
+                    }
+                }
+            document.querySelector(`#resultados`).innerText += `FIM`
+            }
+        }
+    </script>
+</body>
+</html>

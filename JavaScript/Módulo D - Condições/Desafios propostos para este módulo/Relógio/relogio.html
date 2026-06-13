@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relógio</title>
+</head>
+<body>
+    <h1>Relógio</h1>
+    <div id="resultado"></div>
+    <div id="imagem"></div>
+    <script>
+        function atualizar() {
+            const data = new Date() 
+            const hora = new Date().getHours()
+            const periodo = hora >= 12 ? 'PM' : 'AM'
+            const minutos = String(data.getMinutes()).padStart(2, '0')
+            document.querySelector(`#resultado`).innerText = `A hora atual é: ${hora}:${minutos} ${periodo}`
+            if (hora >= 6) {
+                document.querySelector(`#imagem`).innerHTML = `<img src="Imagens/Manhã.jpg" alt="Imagem" style="width: 500px; height: 500px;">`
+            }
+            if (hora >= 12) {
+                document.querySelector(`#imagem`).innerHTML = `<img src="Imagens/Tarde.jpg" alt="Imagem" style="width: auto; height: 500px;">`
+            }
+            if (hora >= 18) {
+                document.querySelector(`#imagem`).innerHTML = `<img src="Imagens/Noite.jpg" alt="Imagem" style="width: auto; height: 500px;">`
+            }
+            if (hora >= 24) {
+                document.querySelector(`#imagem`).innerHTML = `<img src="Imagens/Madrugada.jpg" alt="Imagem" style="width: auto; height: 500px;">`
+            }}
+        setInterval(atualizar, 1000);
+    </script>
+</body>
+</html>
